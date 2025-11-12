@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="500" prefWidth="800" styleClass="mainPane" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.ems_final.Controllers.Student_Event_registrationController">
+
+    <stylesheets>
+        <URL value="@/com/mycompany/ems_final/css/student_event_registration.css" />
+    </stylesheets>
+
+    <children>
+        <!-- Background Image -->
+        <ImageView fitHeight="669.0" fitWidth="850.0" pickOnBounds="true" preserveRatio="false">
+            <image>
+                <Image url="@../Images/user_home.jpg" />
+            </image>
+        </ImageView>
+
+        <!-- Semi-transparent form card -->
+        <VBox alignment="CENTER" layoutX="100.0" layoutY="60.0" prefHeight="516.0" prefWidth="622.0" spacing="15" styleClass="form-card">
+            
+            <Label styleClass="form-title" text="Register for Event" />
+
+            <GridPane alignment="CENTER" hgap="15" vgap="15">
+                <columnConstraints>
+                    <ColumnConstraints halignment="RIGHT" />
+                    <ColumnConstraints halignment="LEFT" />
+                </columnConstraints>
+
+                <Label text="Name:" textFill="white" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                <TextField fx:id="student_name" editable="false" promptText="Enter your full name" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                <Label text="Email:" textFill="white" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                <TextField fx:id="student_email" editable="false" promptText="Enter your email" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                <Label text="Phone:" textFill="white" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                <TextField fx:id="student_phone_number" editable="false" promptText="Enter your phone number" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                <Label text="Class:" textFill="white" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                <TextField fx:id="student_class" promptText="Class" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                <Label text="Division:" textFill="white" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+                <TextField fx:id="student_div" promptText="Division/Section" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+                <Label text="College:" textFill="white" GridPane.columnIndex="0" GridPane.rowIndex="5" />
+                <TextField fx:id="student_college" promptText="College Name" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+
+                <Label text="Roll No:" textFill="white" GridPane.columnIndex="0" GridPane.rowIndex="6" />
+                <TextField fx:id="student_rollNo" promptText="Roll Number" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+
+                <Label text="Branch:" textFill="white" GridPane.columnIndex="0" GridPane.rowIndex="7" />
+                <TextField fx:id="student_branch" promptText="Branch" GridPane.columnIndex="1" GridPane.rowIndex="7" />
+
+                <Label text="Event Type:" textFill="white" GridPane.columnIndex="0" GridPane.rowIndex="8" />
+                <TextField fx:id="student_eventName" editable="false" promptText="Event Type" GridPane.columnIndex="1" GridPane.rowIndex="8" />
+            <rowConstraints>
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+            </rowConstraints>
+            </GridPane>
+
+            <HBox alignment="CENTER" spacing="20">
+                <Button fx:id="UserHomeButton" onAction="#HandleUserHomeButton" styleClass="secondary-btn" text="← Go Back" />
+                <Button fx:id="studentRegisterButton" onAction="#HandleStudentEventRegisteration" styleClass="primary-btn" text="Register →" />
+            </HBox>
+
+            <Label styleClass="note-label" text="Write 'NA' if anything not available" textFill="#ddd" />
+        </VBox>
+    </children>
+</AnchorPane>

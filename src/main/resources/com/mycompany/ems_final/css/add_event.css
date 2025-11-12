@@ -1,0 +1,64 @@
+.root {
+    -fx-background-color: linear-gradient(to right, #e3f2fd, #bbdefb);
+    -fx-font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+.container {
+    -fx-background-color: white;
+    -fx-padding: 30;
+    -fx-max-width: 750;
+    -fx-alignment: center;
+    -fx-spacing: 25;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 20, 0, 0, 10);
+    -fx-translate-y: 20;
+}
+
+.page-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1976d2;
+}
+
+.field-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #444;
+    -fx-font-weight: bold;
+}
+
+.input-field {
+    -fx-background-color: #f9f9f9;
+    -fx-padding: 8 12;
+    -fx-border-color: #ccc;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+.input-field:focused {
+    -fx-border-color: #1976d2;
+    -fx-effect: dropshadow(gaussian, #90caf9, 8, 0, 0, 0);
+}
+
+.primary-btn {
+    -fx-background-color: #1976d2;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 25;
+    -fx-background-radius: 8;
+}
+
+.primary-btn:hover {
+    -fx-background-color: #0d47a1;
+}
+
+.back-btn {
+    -fx-background-color: #e0e0e0;
+    -fx-text-fill: #333;
+    -fx-font-weight: bold;
+    -fx-padding: 10 25;
+    -fx-background-radius: 8;
+}
+
+.back-btn:hover {
+    -fx-background-color: #bdbdbd;
+}

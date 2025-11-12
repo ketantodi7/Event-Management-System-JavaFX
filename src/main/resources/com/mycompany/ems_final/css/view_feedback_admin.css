@@ -1,0 +1,62 @@
+.main-container {
+    -fx-background-color: transparent;
+    -fx-font-family: 'Poppins', sans-serif;
+    -fx-text-fill: #ffffff;
+}
+
+.overlay-pane {
+    -fx-background-color: rgba(0, 0, 0, 0.5);
+}
+
+.page-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.feedback-table {
+    -fx-background-color: white;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-border-color: #dddddd;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 8, 0.3, 0, 2);
+    -fx-padding: 10;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #f0f1f2;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: #f0f1f2;
+    -fx-text-fill: white;
+}
+
+.table-view .table-row-cell {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #333333;
+}
+
+.table-view .table-row-cell:odd {
+    -fx-background-color: #f7f9fc;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}
+
+.btn-back {
+    -fx-background-color: linear-gradient(to right, #3498db, #2ecc71);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+    -fx-padding: 8 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0.3, 0, 2);
+}
+
+.btn-back:hover {
+    -fx-background-color: linear-gradient(to right, #2ecc71, #3498db);
+}

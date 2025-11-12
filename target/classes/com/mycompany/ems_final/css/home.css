@@ -1,0 +1,62 @@
+.main-root {
+    -fx-background-color: linear-gradient(to bottom right, #fdfbfb, #ebedee);
+    -fx-font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+.navbar {
+    -fx-background-color: #2d3436;
+    -fx-padding: 10 30;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 2);
+}
+
+.nav-title {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.nav-btn {
+    -fx-background-color: #0984e3;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 6 15;
+    -fx-background-radius: 20;
+}
+
+.nav-btn:hover {
+    -fx-background-color: #74b9ff;
+}
+
+.hero-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2d3436;
+}
+
+.hero-subtitle {
+    -fx-font-size: 16px;
+    -fx-text-fill: #636e72;
+}
+
+.section-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2d3436;
+}
+
+.modern-table {
+    -fx-background-color: white;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 10, 0, 0, 5);
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #dfe6e9;
+}
+
+.table-view .column-header {
+    -fx-background-color: #0984e3;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}

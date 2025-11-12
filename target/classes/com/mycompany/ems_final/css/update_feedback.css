@@ -1,0 +1,55 @@
+.root {
+    -fx-font-family: 'Segoe UI';
+}
+
+.feedback-card {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-padding: 30;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(three-pass-box, rgba(255,255,255,0.2), 10, 0, 0, 5);
+    -fx-min-width: 400;
+}
+
+.input-field, .textarea {
+    -fx-background-color: rgba(255,255,255,0.9);
+    -fx-border-color: transparent;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 8;
+    -fx-font-size: 14;
+}
+
+.input-field:focused, .textarea:focused {
+    -fx-border-color: #00b4d8;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,180,216,0.3), 10, 0, 0, 0);
+}
+
+.nav-button {
+    -fx-background-radius: 10;
+    -fx-font-size: 15px;
+    -fx-padding: 8 25;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0.2, 0, 2);
+    -fx-background-color: linear-gradient(to right, #636363, #a2ab58);
+}
+
+.nav-button:hover {
+    -fx-background-color: linear-gradient(to right, #757f9a, #d7dde8);
+    -fx-text-fill: #222;
+}
+
+.primary-button {
+    -fx-background-color: linear-gradient(to right, #00b4d8, #0096c7);
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-font-size: 14;
+    -fx-padding: 6 16;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: linear-gradient(to right, #0096c7, #0077b6);
+}

@@ -1,0 +1,72 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #1f1c2c, #928dab);
+    -fx-font-family: 'Poppins', sans-serif;
+}
+
+.glass-card {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-background-radius: 20;
+    -fx-border-color: rgba(255, 255, 255, 0.25);
+    -fx-border-radius: 20;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 20, 0.4, 0, 6);
+}
+
+.title {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 4, 0.3, 0, 2);
+}
+
+.showAlert{
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 4, 0.3, 0, 2);
+}
+
+.sidebar-btn {
+    -fx-background-color: linear-gradient(to right, #36d1dc, #5b86e5);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 10 20;
+    -fx-cursor: hand;
+    -fx-pref-width: 140;
+}
+
+.sidebar-btn:hover {
+    -fx-background-color: linear-gradient(to right, #5b86e5, #36d1dc);
+    -fx-effect: dropshadow(gaussian, rgba(255,255,255,0.4), 8, 0.3, 0, 0);
+}
+
+.logout-btn {
+    -fx-background-color: linear-gradient(to right, #ff512f, #dd2476);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 8 20;
+    -fx-cursor: hand;
+}
+
+.logout-btn:hover {
+    -fx-background-color: linear-gradient(to right, #f85032, #e73827);
+}
+
+.table {
+    -fx-background-color: rgba(255,255,255,0.8);
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: transparent;
+}
+
+.table .column-header-background {
+    -fx-background-color: linear-gradient(to right, #36d1dc, #5b86e5);
+}
+
+.table .label {
+    -fx-text-fill: #222;
+    -fx-font-weight: bold;
+}

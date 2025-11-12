@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="524.0" prefWidth="852.0" styleClass="root" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.ems_final.Controllers.Add_eventController">
+
+    <stylesheets>
+        <URL value="@/com/mycompany/ems_final/css/add_event.css" />
+    </stylesheets>
+
+    <children>
+
+        <!-- Page Container -->
+        <VBox alignment="TOP_CENTER" layoutX="26.0" layoutY="14.0" prefHeight="461.0" prefWidth="800" spacing="20" styleClass="container">
+            <Label styleClass="page-title" text="Add New Event" />
+
+            <GridPane hgap="25" vgap="15">
+                <columnConstraints>
+                    <ColumnConstraints halignment="LEFT" percentWidth="50" />
+                    <ColumnConstraints halignment="LEFT" percentWidth="50" />
+                </columnConstraints>
+
+                <!-- Row 0 (labels) -->
+                <Label styleClass="field-label" text="Event Name" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                <Label styleClass="field-label" text="Event Description" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                <!-- Row 1 (inputs) -->
+                <TextField fx:id="EventName" promptText="Event Name" styleClass="input-field" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                <TextField fx:id="EventDesc" promptText="Short Description" styleClass="input-field" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                <!-- Row 2 (labels) -->
+                <Label styleClass="field-label" text="Fees (₹)" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                <Label styleClass="field-label" text="Type" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                <!-- Row 3 (inputs) -->
+                <TextField fx:id="EventFees" promptText="Amount" styleClass="input-field" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                <TextField fx:id="EventType" promptText="e.g. Technical" styleClass="input-field" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                <!-- Row 4 (labels) -->
+                <Label styleClass="field-label" text="Start Date" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+                <Label styleClass="field-label" text="End Date" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+                <!-- Row 5 (date pickers) -->
+                <DatePicker fx:id="EventStart" prefHeight="26.0" prefWidth="394.0" promptText="Select Start Date" GridPane.columnIndex="0" GridPane.rowIndex="5" />
+                <DatePicker fx:id="EventEnd" prefHeight="26.0" prefWidth="391.0" promptText="Select End Date" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+            <rowConstraints>
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+            </rowConstraints>
+            </GridPane>
+
+            <HBox alignment="CENTER" spacing="20">
+                <Button fx:id="HomeButton" onAction="#handleAdminHomeBackButton" styleClass="back-btn" text="← Back" />
+                <Button fx:id="AddEventButton" onAction="#handleAddEventButton" styleClass="primary-btn" text="Add Event →" />
+            </HBox>
+        </VBox>
+
+    </children>
+</AnchorPane>

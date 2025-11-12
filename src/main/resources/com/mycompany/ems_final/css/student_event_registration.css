@@ -1,0 +1,64 @@
+.mainPane {
+    -fx-background-color: linear-gradient(to bottom right, #1a1a1a, #333);
+}
+
+.form-card {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 15;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 10, 0, 0, 5);
+    -fx-border-color: rgba(255,255,255,0.2);
+    -fx-border-radius: 15;
+}
+
+.form-title {
+    -fx-font-size: 28px;
+    -fx-font-family: "Poppins", "Segoe UI", sans-serif;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.text-field {
+    -fx-background-radius: 8;
+    -fx-background-color: rgba(255,255,255,0.9);
+    -fx-font-size: 14px;
+    -fx-prompt-text-fill: #888;
+}
+
+.text-field:focused {
+    -fx-border-color: #42a5f5;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 8;
+}
+
+.primary-btn {
+    -fx-background-color: linear-gradient(to right, #42a5f5, #1e88e5);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 20 8 20;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+.primary-btn:hover {
+    -fx-background-color: linear-gradient(to right, #64b5f6, #2196f3);
+}
+
+.secondary-btn {
+    -fx-background-color: transparent;
+    -fx-border-color: #90caf9;
+    -fx-border-radius: 10;
+    -fx-text-fill: #90caf9;
+    -fx-padding: 8 20 8 20;
+    -fx-cursor: hand;
+}
+
+.secondary-btn:hover {
+    -fx-background-color: rgba(144,202,249,0.2);
+}
+
+.note-label {
+    -fx-font-size: 12px;
+    -fx-opacity: 0.8;
+    -fx-padding: 5;
+}

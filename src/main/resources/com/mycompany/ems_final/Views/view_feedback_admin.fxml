@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Rectangle2D?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="500.0" prefWidth="800.0"
+            styleClass="main-container"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.mycompany.ems_final.Controllers.View_feedback_adminController">
+    
+    <stylesheets>
+        <URL value="@/com/mycompany/ems_final/css/view_feedback_admin.css" />
+    </stylesheets>
+
+    <children>
+
+        <!-- Background -->
+        <ImageView fitHeight="500.0" fitWidth="800.0" pickOnBounds="true" preserveRatio="false">
+            <image>
+                <Image url="@../Images/admin_home_bg.png" />
+            </image>
+        </ImageView>
+
+        <!-- Semi-transparent overlay for readability -->
+        <AnchorPane layoutX="0" layoutY="0" prefHeight="500.0" prefWidth="800.0" styleClass="overlay-pane"/>
+
+        <!-- Header -->
+        <Label layoutX="30.0" layoutY="30.0" text="Admin Feedback Dashboard" styleClass="page-title"/>
+
+        <!-- Table -->
+        <TableView fx:id="FeedbackTable" layoutX="30.0" layoutY="100.0" prefHeight="330.0" prefWidth="740.0" styleClass="feedback-table">
+            <columns>
+                <TableColumn fx:id="studentName" text="Student Name" prefWidth="120.0"/>
+                <TableColumn fx:id="studentEmail" text="Email" prefWidth="120.0"/>
+                <TableColumn fx:id="studentPhone" text="Phone" prefWidth="100.0"/>
+                <TableColumn fx:id="EventName" text="Event Name" prefWidth="120.0"/>
+                <TableColumn fx:id="CollegeName" text="College" prefWidth="120.0"/>
+                <TableColumn fx:id="FeedbackTitle" text="Title" prefWidth="100.0"/>
+                <TableColumn fx:id="FeedbackDesc" text="Description" prefWidth="160.0"/>
+                <TableColumn fx:id="FeedbackDate" text="Date" prefWidth="100.0"/>
+            </columns>
+        </TableView>
+
+        <!-- Back Button -->
+        <Button fx:id="HomePageBackButton" layoutX="30.0" layoutY="450.0"
+                text="← Go Back" onAction="#HandlleHomePageBackButton"
+                styleClass="btn-back"/>
+
+    </children>
+</AnchorPane>
+
